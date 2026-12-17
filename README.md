@@ -1,8 +1,31 @@
+# tianhaooooo.github.io
 
-# Instructions
+Personal homepage of Tianhao Wu, built with Jekyll and served by GitHub Pages.
 
-1. Modify the homepage: _pages/about.md; CV: _pages/cv.md
+## Updating content
 
-# Acknowledgements:
-This academic website was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License. See LICENSE.md.
+All homepage content lives in `_data/` — edit these files (on GitHub or locally):
 
+| File | What it controls |
+| --- | --- |
+| `_data/profile.yml` | Name, photo, bio, research interests, quote, links |
+| `_data/news.yml` | News list (newest first; `tag`: award / paper / milestone) |
+| `_data/publications.yml` | Papers and patents (optional thumbnail `image` and `links`) |
+| `_data/experience.yml` | Education, teaching, awards |
+
+Publication thumbnails go in `images/` (for example `images/pubs/vibrun.png`), then set
+`image: "/images/pubs/vibrun.png"` on that entry.
+
+## Local preview
+
+```bash
+bundle install              # once
+bundle exec jekyll serve    # then open http://localhost:4000
+```
+
+## Layout
+
+- `index.html` – homepage sections
+- `_layouts/default.html` – page shell (nav, footer)
+- `_includes/pub.html` – one publication card
+- `assets/css/style.css`, `assets/js/main.js` – styles and small scripts

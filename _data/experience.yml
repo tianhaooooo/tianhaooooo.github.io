@@ -1,0 +1,45 @@
+# Education & positions, newest first. `period` is free text; `logo` is optional.
+education:
+  - degree: "Ph.D. in Computer Science"
+    school: "University of Georgia"
+    logo: "/images/logos/uga.png"
+    detail: "MoSIS Lab · Advisor: Dr. Jian Liu"
+    period: "2025 – Present"
+    place: "Athens, GA"
+
+  - degree: "M.S. in Computer Science"
+    school: "University of Tennessee, Knoxville"
+    logo: "/images/logos/utk.png"
+    detail: "MoSIS Lab · Advisor: Dr. Jian Liu"
+    period: "2023 – 2025"
+    place: "Knoxville, TN"
+
+  - degree: "B.S."
+    school: "Northeast Agricultural University"
+    logo: "/images/logos/neau.png"
+    detail: ""
+    period: "2018 – 2022"
+    place: "Harbin, China"
+
+teaching:
+  school: "Teaching Assistant, University of Tennessee, Knoxville"
+  courses:
+    - course: "COSC 559: Human-Computer Interaction"
+      term: "Spring 2025"
+    - course: "COSC 202: Data Structures"
+      term: "Fall 2024"
+    - course: "COSC 422: Applied Machine Learning"
+      term: "Spring 2024"
+    - course: "ECE 469/569: Mobile and Embedded System Security"
+      term: "Fall 2023"
+
+awards:
+  - name: "Graduate Student Research Award"
+    org: "School of Computing, University of Georgia"
+    year: "2026"
+  - name: "Graduate School Fellowship (GSF)"
+    org: "University of Tennessee, Knoxville"
+    year: "2023 – 2024"
+  - name: "Merit Scholarship"
+    org: "Northeast Agricultural University"
+    year: "2020 – 2021"

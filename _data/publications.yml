@@ -1,0 +1,72 @@
+# Newest first.
+#   venue:   short label on the badge (e.g. "UbiComp 2025")
+#   type:    preprint | paper | patent   (when a preprint is accepted, change it to paper and update venue)
+#   image:   optional thumbnail, e.g. "/images/pubs/vibrun.png" (about 16:10 works best)
+#   equal:   optional note for equal contribution
+#   links:   optional list of { label, url }, e.g. Paper / Code / Video / Slides
+#   highlight: true marks a first-author / key paper
+- title: "EMG-FM-Bench: A Comprehensive Benchmark for Foundation Model Transfer and Adaptation on Electromyography"
+  authors: "Tianhao Wu, Jiawei Yu, Xiangdong Hu, Xu Wu, Hongyu Wu, Sidharth Anupkrishnan, Amirmohammad Radmehr, Yi Chen Liu, Phuc Nguyen, Yi Wu, Jian Liu"
+  venue: "arXiv 2026"
+  type: preprint
+  highlight: true
+  image: "/images/pubs/emg-fm-bench.png"
+  links:
+    - label: arXiv
+      url: "https://arxiv.org/abs/2610.06450"
+    - label: PDF
+      url: "https://arxiv.org/pdf/2610.06450"
+
+- title: "Portable AI-driven electrochemical aptasensor for real-time Staphylococcus aureus detection in food and beverages"
+  authors: "Shokoufeh Soleimani, Tianhao Wu, Jian Liu, Michael K. Danquah"
+  venue: "Microchimica Acta 2025"
+  type: paper
+  image: "/images/pubs/aptasensor.png"
+  links:
+    - label: Paper
+      url: "https://doi.org/10.1007/s00604-025-07643-7"
+
+- title: "VibRun: Real-time Unobtrusive Gait Analysis for Treadmill Running via Footstep Vibrations"
+  authors: "Tianhao Wu, Yi Wu, Bibek Poudel, Syed Irfan Ali, Rajasi Gore, Weizi Li, Zan Gao, Çağdaş Karataş, Jian Liu"
+  venue: "IMWUT / UbiComp 2025"
+  type: paper
+  highlight: true
+  image: "/images/pubs/vibrun.png"
+  links:
+    - label: Paper
+      url: "https://doi.org/10.1145/3749539"
+
+- title: "mm-RunAssist: mmWave-based Respiratory and Running Rhythm Analysis During Treadmill Workouts"
+  authors: "Chandler Jackson Bauder*, Tianhao Wu*, Syed Irfan Ali Meerza, Aly Fathy, Jian Liu"
+  equal: "* Equal contribution"
+  venue: "IMWUT / UbiComp 2025"
+  type: paper
+  highlight: true
+  image: "/images/pubs/mm-runassist.png"
+  links:
+    - label: Paper
+      url: "https://doi.org/10.1145/3749458"
+
+- title: "3D Facial Tracking and User Authentication through Lightweight Single-ear Biosensors"
+  authors: "Yi Wu, Xiande Zhang, Tianhao Wu, Bing Zhou, Phuc Nguyen, Jian Liu"
+  venue: "IEEE TMC 2024"
+  type: paper
+  image: "/images/pubs/bioface3d.png"
+  links:
+    - label: Paper
+      url: "https://doi.org/10.1109/TMC.2024.3470339"
+
+- title: "MM-MURE: mmWave-Based Multi-Subject Respiration Monitoring via End-to-End Deep Learning"
+  authors: "Chandler Bauder, Abdel-Kareem Moadi, Vijaysrinivas Rajagopal, Tianhao Wu, Jian Liu, Aly E. Fathy"
+  venue: "IEEE J-ERM 2024"
+  type: paper
+  image: "/images/pubs/mm-mure.png"
+  links:
+    - label: Paper
+      url: "https://doi.org/10.1109/JERM.2024.3443782"
+
+- title: "User Authentication and Photo-realistic Facial Animation Rendering via Ear-worn Biosensors"
+  authors: "Jian Liu, VP Nguyen, Yi Wu, Xiande Zhang, Tianhao Wu"
+  venue: "U.S. Provisional Patent 2023"
+  type: patent
+  links: []

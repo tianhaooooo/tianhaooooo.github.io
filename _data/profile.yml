@@ -1,0 +1,43 @@
+# Basic info shown at the top of the homepage.
+name: "Tianhao Wu"
+name_native: "吴天昊"
+role: "Ph.D. Student"
+affiliation: "School of Computing, University of Georgia"
+location: "Athens, Georgia, USA"
+photo: "/images/avatar.jpg"   # square crop of images/personal.jpg
+email: "Tianhao.Wu1@uga.edu"
+
+# Bio paragraphs (Markdown allowed: **bold**, [link](url)).
+bio:
+  - >-
+    I am a Ph.D. student in the [School of Computing](https://computing.uga.edu/)
+    at [The University of Georgia (UGA)](https://www.uga.edu/), and a member of the
+    [MoSIS Lab](https://mosis.uga.edu/) advised by [Dr. Jian Liu](https://mosis.uga.edu/jianliu/).
+    Before that, I received my M.S. in Computer Science from
+    [The University of Tennessee, Knoxville (UTK)](https://www.utk.edu/), also under Dr. Liu.
+  - >-
+    My research focuses on **AI for smart fitness and healthcare**. I use mobile sensing,
+    deep learning, and foundation models to understand fine-grained human motion and
+    physiological signals.
+
+interests:
+  - Mobile & Wearable Sensing
+  - Human-Computer Interaction (HCI)
+  - Human Motion Analysis
+  - Digital Health
+  - Foundation Models
+
+# Icon names come from Font Awesome 6 (https://fontawesome.com/search?ic=free).
+links:
+  - label: Email
+    url: "mailto:Tianhao.Wu1@uga.edu"
+    icon: "fa-solid fa-envelope"
+  - label: Google Scholar
+    url: "https://scholar.google.com/citations?user=wD7KOHoAAAAJ&hl=en&oi=sra"
+    icon: "fa-solid fa-graduation-cap"
+  - label: GitHub
+    url: "https://github.com/tianhaooooo"
+    icon: "fa-brands fa-github"
+  - label: ORCID
+    url: "https://orcid.org/0009-0004-0647-8934"
+    icon: "fa-brands fa-orcid"

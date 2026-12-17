@@ -1,0 +1,24 @@
+# Newest first. `tag` is optional: award | paper | milestone
+- date: "Oct 2026"
+  tag: paper
+  text: "Released **EMG-FM-Bench**, a benchmark for foundation model transfer and adaptation on electromyography, on [arXiv](https://arxiv.org/abs/2610.06450)."
+
+- date: "Apr 2026"
+  tag: award
+  text: "Received the **Graduate Student Research Award** from the UGA School of Computing."
+
+- date: "Oct 2025"
+  tag: paper
+  text: "One paper accepted to *Microchimica Acta* (Springer Nature)."
+
+- date: "Aug 2025"
+  tag: paper
+  text: "Two papers accepted to **IMWUT / UbiComp 2025**, both on fitness and treadmill-based training."
+
+- date: "Aug 2025"
+  tag: milestone
+  text: "Moved from UTK to UGA to continue my Ph.D."
+
+- date: "Aug 2025"
+  tag: milestone
+  text: "Graduated with an M.S. in Computer Science from UTK."
